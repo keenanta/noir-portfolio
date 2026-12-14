@@ -117,6 +117,5 @@ Current versions of Chrome, Edge, Firefox and Safari, on desktop and mobile.
  
 ## Contact
 
-[KVLAR TEAM](https://kvlarteam.site) | Email : [kvlarteam@gmail.com](mailto:kvlarteam@gmail.com)
-Handryansyah Purba — Web Developer & UI/UX Designer | Email: [handryansyah1@gmail.com](mailto:handryansyah1@gmail.com)
- 
+- [KVLAR TEAM](https://kvlarteam.site) | Email : [kvlarteam@gmail.com](mailto:kvlarteam@gmail.com)
+- Handryansyah Purba — Web Developer & UI/UX Designer | Email: [handryansyah1@gmail.com](mailto:handryansyah1@gmail.com)
