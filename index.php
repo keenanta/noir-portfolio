@@ -173,4 +173,4 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-<script src="index.js?version=1.0.0"></script>
+<script src="assets/js/index.js?version=1.0.0"></script>
