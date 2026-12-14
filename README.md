@@ -48,7 +48,7 @@ Adjust the paths below to match your repository.
 1. Clone the repository:
  
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/keenan/noir-portfolio.git
    cd <your-repo>
    ```
  
