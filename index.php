@@ -2,7 +2,7 @@
 <meta name="claude:viewport-fit-sides" content="cover" />
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap"/>
-<link rel="stylesheet" href="style.css?version=1.0.0"/>
+<link rel="stylesheet" href="assets/css/style.css?version=1.0.0"/>
 <div id="progress"></div>
 
 <nav>
