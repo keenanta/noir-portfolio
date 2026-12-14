@@ -33,7 +33,7 @@ Adjust the paths below to match your repository.
  
 ```
 .
-├── index.html              # page markup (index.php if you serve it with PHP)
+├── index.php               # page markup (index.php if you serve it with PHP)
 ├── assets/
 │   ├── css/                # styles
 │   ├── js/
@@ -52,7 +52,7 @@ Adjust the paths below to match your repository.
    cd noir-portfolio
    ```
  
-2. Open `index.html` in a browser, or serve the folder locally:
+2. Open `index.php` in a browser, or serve the folder locally:
  
    ```bash
    # any static server works, for example:
