@@ -65,7 +65,7 @@ Adjust the paths below to match your repository.
  
    ```html
    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
-   <script src="assets/js/main.js"></script>
+   <script src="assets/js/index.js"></script>
    ```
  
 4. In your CSS, keep `html { scroll-behavior: auto; }`. Lenis and the auto-scroll tour handle smoothness themselves.
