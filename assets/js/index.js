@@ -6,7 +6,7 @@
     role: "Web Developer | UI/UX Designer",
     email: "john.doe@example.com",
     tag: "Open for hire, freelance, or collaboration.",
-    photo: "assets/img/profile.png",
+    photo: "",
     stats: [
       ["3", "Release Project"],
       ["1 th", "Experience"],
