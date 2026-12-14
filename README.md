@@ -48,8 +48,8 @@ Adjust the paths below to match your repository.
 1. Clone the repository:
  
    ```bash
-   git clone https://github.com/keenan/noir-portfolio.git
-   cd <your-repo>
+   git clone https://github.com/keenanta/noir-portfolio.git
+   cd noir-portfolio
    ```
  
 2. Open `index.html` in a browser, or serve the folder locally:
